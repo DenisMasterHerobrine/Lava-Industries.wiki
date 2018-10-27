@@ -1,7 +1,3 @@
-## **Lava Coal**
-
-Lava Coal can burn 128 items in a furnace or it can be a good fuel for RF generators, which burns items. (for example: 1 Lava Coal = 2.560.000 RF in Petrified Fuel Generator from Industrial Foregoing) You can craft **Lava Coal Block** with 9 Lava Coal
-
 ## **Lava Coal Block**
 
 Lava Coal Block can burn 1280 items in a furnace or it can be a good fuel for RF generators, which burns items. (for example: 1 Lava Coal Block = 25.600.000 RF in Petrified Fuel Generator from Industrial Foregoing)
