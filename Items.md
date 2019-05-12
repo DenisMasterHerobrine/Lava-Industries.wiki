@@ -17,3 +17,7 @@ It's a typical junk food. If you combine Lava Coal, Golden Apple and Nether Bric
 ## **Lava Ingot**
 
 It's an alloy of Coalnite, Gold and Lava. Can be used in tools for now.
+
+## **Lava Infused Diamond**
+
+It's only crafting ingridient so far.
